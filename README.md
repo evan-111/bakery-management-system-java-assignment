@@ -45,3 +45,4 @@ java Main
 - All classes are in the default (unnamed) package — no build system is used.
 - Admin credentials are hardcoded in `Admin.java`.
 - Customer data (email + password) persists only for the duration of the session (in-memory).
+
